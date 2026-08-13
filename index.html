@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08080A" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>Lopim Official — Roblox Game Developer &amp; UGC Creator</title>
+    <meta
+      name="description"
+      content="Roblox game developer behind 20M+ visits and a 700K+ member group. UGC Creator. Portfolio of games and items."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+
+    <!-- Fonty wpiete w HTML, a nie przez @import w CSS - przegladarka znajduje je
+         od razu, bez lancucha HTML -> CSS -> CSS fontow.
+         preload + onload zdejmuje je z krytycznej sciezki renderowania: tekst
+         pojawia sie natychmiast w foncie zapasowym i podmienia sie (display=swap). -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700&display=swap"
+      onload="this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700&display=swap"
+      />
+    </noscript>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Lopim Official — Roblox Game Developer &amp; UGC Creator" />
+    <meta
+      property="og:description"
+      content="20M+ visits. 700K+ group members. UGC Creator. See the projects."
+    />
+    <!-- Podglady linkow (Discord, X) wymagaja PELNEGO adresu, nie wzglednej sciezki.
+         Jesli zmienisz nazwe repo albo podepniesz wlasna domene - popraw te dwa adresy. -->
+    <meta property="og:url" content="https://lopim121212.github.io/LopimDev/" />
+    <meta property="og:image" content="https://lopim121212.github.io/LopimDev/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lopim Official — Roblox Game Developer &amp; UGC Creator" />
+    <meta
+      name="twitter:description"
+      content="20M+ visits. 700K+ group members. UGC Creator. See the projects."
+    />
+    <meta name="twitter:image" content="https://lopim121212.github.io/LopimDev/og.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

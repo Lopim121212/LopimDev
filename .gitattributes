@@ -1,0 +1,18 @@
+# --- Git LFS: pliki wideo sa ciezkie, trzymamy je poza historia gita ---
+# WAZNE: zanim dodasz pierwszy .mp4, odpal raz w repo:  git lfs install
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+
+# --- normalizacja koncow linii ---
+* text=auto eol=lf
+
+# --- pliki binarne: bez konwersji ---
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
