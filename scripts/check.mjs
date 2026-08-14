@@ -26,7 +26,7 @@ page.on('response', (r) => {
   if (r.status() >= 400) failed.push(`HTTP ${r.status()} ${r.url()}`);
 });
 
-await page.goto('http://localhost:5173/', { waitUntil: 'networkidle0' });
+await page.goto(process.env.CHECK_URL ?? 'http://localhost:5173/', { waitUntil: 'networkidle0' });
 await page.evaluate(() => document.fonts.ready);
 await new Promise((r) => setTimeout(r, 1200));
 
