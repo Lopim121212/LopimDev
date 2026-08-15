@@ -38,8 +38,10 @@ jobs:
 
       - name: Build
         env:
-          # strona projektu dziala pod /nazwa-repo/, chyba ze to repo user.github.io
-          VITE_BASE: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && '/' || format('/{0}/', github.event.repository.name) }}
+          # Strona stoi na wlasnej domenie (public/CNAME -> lopim.org), wiec pliki
+          # serwuja sie z roota. Base MUSI byc '/', inaczej index.html szuka
+          # /nazwa-repo/assets/... i dostaje 404 -> pusta, czarna strona.
+          VITE_BASE: '/'
         run: npm run build
 
       - name: Setup Pages
